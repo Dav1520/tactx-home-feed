@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:22:07Z",
+ "updated": "2026-11-29T11:48:41Z",
  "week": {
   "date": "w/c 23 Nov 2026",
   "items": [
@@ -157,6 +157,13 @@
  ],
  "mwVideos": [
   {
+   "title": "Tasos Douvikas: The Full Class",
+   "href": "https://tactxcoach.com/programs/tasos-douvikas-number-9-role",
+   "img": "https://alpha.uscreencdn.com/images/programs/4431187/horizontal/ace19ccc-f97b-413e-b4e6-215651ca612c.jpg?auto=webp&width=640",
+   "dur": "51 min",
+   "meta": "Live class recording"
+  },
+  {
    "title": "Aston Villa v Man City: The Full Class",
    "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
    "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
@@ -164,10 +171,10 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Tasos Douvikas: The Full Class",
-   "href": "https://tactxcoach.com/programs/tasos-douvikas-number-9-role",
-   "img": "https://alpha.uscreencdn.com/images/programs/4431187/horizontal/ace19ccc-f97b-413e-b4e6-215651ca612c.jpg?auto=webp&width=640",
-   "dur": "51 min",
+   "title": "Spurs v Ipswich: The Full Class",
+   "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
+   "img": "https://alpha.uscreencdn.com/images/programs/4455597/horizontal/bca61ea2-31f5-4b92-b63d-3e07d00cdb7b.jpg?auto=webp&width=640",
+   "dur": "53 min",
    "meta": "Live class recording"
   },
   {
@@ -182,13 +189,6 @@
    "href": "https://tactxcoach.com/programs/attacking-transition-risk-practice01-season-01",
    "img": "https://alpha.uscreencdn.com/images/programs/4426931/horizontal/de16423b-c8fb-4213-9d04-f1f2eaf3fa79.jpg?auto=webp&width=640",
    "dur": "32 min",
-   "meta": "Live class recording"
-  },
-  {
-   "title": "Klopp's Germany: The Full Class",
-   "href": "https://tactxcoach.com/programs/klopp-germany-counter-press-tactical-analysis",
-   "img": "https://alpha.uscreencdn.com/images/programs/4385033/horizontal/c26a3241-c86e-4fc4-b026-4ceef92f781e.jpg?auto=webp&width=640",
-   "dur": "51 min",
    "meta": "Live class recording"
   }
  ]
