@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T17:33:00Z",
+ "updated": "2026-12-01T11:21:53Z",
  "week": {
   "date": "w/c 30 Nov 2026",
   "items": [
    {
-    "kind": "New practice, 30 Nov",
-    "name": "The 3v3 Game: Sweeper Keeper",
-    "href": "https://tactxcoach.com/programs/3v3-game-2-sweeper-keeper",
-    "img": "https://alpha.uscreencdn.com/images/programs/4455039/horizontal/7ae7b0b5-9f93-41f7-86fa-34052e74502c.jpeg?auto=webp&width=640"
+    "kind": "Added since 30 Nov",
+    "name": "2 new 3v3 game practices",
+    "href": "https://tactxcoach.com/categories/category-ielc6ylnize",
+    "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640"
    },
    {
     "kind": "Tactical analysis, 25 Nov",
@@ -63,6 +63,13 @@
  ],
  "releases": [
   {
+   "title": "The 3v3 Game: Target Player",
+   "href": "https://tactxcoach.com/programs/3v3-game-3-target-player",
+   "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640",
+   "dur": "1:12",
+   "date": "1 December"
+  },
+  {
    "title": "The 3v3 Game: Sweeper Keeper",
    "href": "https://tactxcoach.com/programs/3v3-game-2-sweeper-keeper",
    "img": "https://alpha.uscreencdn.com/images/programs/4455039/horizontal/7ae7b0b5-9f93-41f7-86fa-34052e74502c.jpeg?auto=webp&width=640",
@@ -103,13 +110,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4442546/horizontal/85280e95-8a49-4ccd-b520-38c16eae2898.jpeg?auto=webp&width=640",
    "dur": "2:14",
    "date": "22 November"
-  },
-  {
-   "title": "The 3v3 Game: 3v3 Practice 6",
-   "href": "https://tactxcoach.com/programs/3v3-practice-06",
-   "img": "https://alpha.uscreencdn.com/images/programs/4441175/horizontal/58b0c954-be69-4364-9fa7-09fb90d594ac.jpeg?auto=webp&width=640",
-   "dur": "1:27",
-   "date": "21 November"
   }
  ],
  "mwCollections": [
@@ -128,17 +128,17 @@
    "free": false
   },
   {
-   "title": "Side Connections and Rotations: How Tuchel Is Finding the Balance",
-   "href": "https://tactxcoach.com/programs/side-connections-and-rotations-how-tuchel-is-finding-the-balance",
-   "img": "https://alpha.uscreencdn.com/images/programs/3889709/horizontal/d62ea3a1-f55a-460b-a7d1-887e4a3ccef3.jpg?auto=webp&width=640",
-   "meta": "39 videos",
-   "free": false
-  },
-  {
    "title": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through",
    "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
    "img": "https://alpha.uscreencdn.com/images/programs/4454024/horizontal/979de67b-c6f6-4f1b-88b7-9d26713d8761.jpg?auto=webp&width=640",
    "meta": "41 videos",
+   "free": false
+  },
+  {
+   "title": "Side Connections and Rotations: How Tuchel Is Finding the Balance",
+   "href": "https://tactxcoach.com/programs/side-connections-and-rotations-how-tuchel-is-finding-the-balance",
+   "img": "https://alpha.uscreencdn.com/images/programs/3889709/horizontal/d62ea3a1-f55a-460b-a7d1-887e4a3ccef3.jpg?auto=webp&width=640",
+   "meta": "39 videos",
    "free": false
   },
   {
@@ -158,17 +158,17 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Aston Villa v Man City: The Full Class",
-   "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
-   "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
-   "dur": "41 min",
-   "meta": "Live class recording"
-  },
-  {
    "title": "Spurs v Ipswich: The Full Class",
    "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
    "img": "https://alpha.uscreencdn.com/images/programs/4455597/horizontal/bca61ea2-31f5-4b92-b63d-3e07d00cdb7b.jpg?auto=webp&width=640",
    "dur": "53 min",
+   "meta": "Live class recording"
+  },
+  {
+   "title": "Aston Villa v Man City: The Full Class",
+   "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
+   "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
+   "dur": "41 min",
    "meta": "Live class recording"
   },
   {
