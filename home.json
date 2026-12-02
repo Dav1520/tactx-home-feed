@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-01T11:21:53Z",
+ "updated": "2026-12-02T11:10:43Z",
  "week": {
   "date": "w/c 30 Nov 2026",
   "items": [
    {
+    "kind": "Live class, Fri 4 Dec, 1pm UK",
+    "name": "The Centre Back Role in Man-to-Man Marking",
+    "href": "https://tactxcoach.com/programs/centre-back-role-man-to-man-marking-live-class",
+    "img": "https://alpha.uscreencdn.com/images/programs/4465365/horizontal/0ee356dc-a1bf-4829-8adc-a441c68d5ca7.jpg?auto=webp&width=640"
+   },
+   {
     "kind": "Added since 30 Nov",
-    "name": "2 new 3v3 game practices",
+    "name": "3 new 3v3 game practices",
     "href": "https://tactxcoach.com/categories/category-ielc6ylnize",
     "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640"
    },
@@ -63,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "The 3v3 Game: Level Up",
+   "href": "https://tactxcoach.com/programs/3v3-game-4-level-up",
+   "img": "https://alpha.uscreencdn.com/images/programs/4455194/horizontal/73a8365c-8394-4b91-b598-e6432d5edd06.jpeg?auto=webp&width=640",
+   "dur": "1:48",
+   "date": "2 December"
+  },
+  {
    "title": "The 3v3 Game: Target Player",
    "href": "https://tactxcoach.com/programs/3v3-game-3-target-player",
    "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640",
@@ -103,13 +116,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4452346/horizontal/6d155c3d-39ce-4bb7-8de1-cb13f1f53b6a.jpeg?auto=webp&width=640",
    "dur": "1:52",
    "date": "24 November"
-  },
-  {
-   "title": "The 3v3 Game: 3v3 Practice 7",
-   "href": "https://tactxcoach.com/programs/3v3-practice-07",
-   "img": "https://alpha.uscreencdn.com/images/programs/4442546/horizontal/85280e95-8a49-4ccd-b520-38c16eae2898.jpeg?auto=webp&width=640",
-   "dur": "2:14",
-   "date": "22 November"
   }
  ],
  "mwCollections": [
