@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:02:40Z",
+ "updated": "2026-12-03T11:22:18Z",
  "week": {
   "date": "w/c 30 Nov 2026",
   "items": [
@@ -11,7 +11,7 @@
    },
    {
     "kind": "Added since 30 Nov",
-    "name": "3 new 3v3 game practices",
+    "name": "4 new 3v3 game practices",
     "href": "https://tactxcoach.com/categories/category-ielc6ylnize",
     "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640"
    },
@@ -69,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "The 3v3 Game: Magic Square",
+   "href": "https://tactxcoach.com/programs/3v3-game-5-magic-square",
+   "img": "https://alpha.uscreencdn.com/images/programs/4455200/horizontal/18d66953-465c-41ab-861d-0ebfd586d4f5.jpeg?auto=webp&width=640",
+   "dur": "0:41",
+   "date": "3 December"
+  },
+  {
    "title": "The 3v3 Game: Level Up",
    "href": "https://tactxcoach.com/programs/3v3-game-4-level-up",
    "img": "https://alpha.uscreencdn.com/images/programs/4455194/horizontal/73a8365c-8394-4b91-b598-e6432d5edd06.jpeg?auto=webp&width=640",
@@ -109,13 +116,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4452426/horizontal/88714a44-511c-49f1-8777-d10ac4d2e392.jpeg?auto=webp&width=640",
    "dur": "2:14",
    "date": "26 November"
-  },
-  {
-   "title": "The 3v3 Game: 3v3 Practice 8",
-   "href": "https://tactxcoach.com/programs/3v3-practice-08",
-   "img": "https://alpha.uscreencdn.com/images/programs/4452346/horizontal/6d155c3d-39ce-4bb7-8de1-cb13f1f53b6a.jpeg?auto=webp&width=640",
-   "dur": "1:52",
-   "date": "24 November"
   }
  ],
  "mwCollections": [
