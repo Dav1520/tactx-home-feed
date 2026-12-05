@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:06:29Z",
+ "updated": "2026-12-05T11:52:39Z",
  "week": {
   "date": "w/c 30 Nov 2026",
   "items": [
@@ -141,17 +141,17 @@
    "free": false
   },
   {
-   "title": "Pep Guardiola Training Methodology",
-   "href": "https://tactxcoach.com/programs/collection-vbxyxgzzqic",
-   "img": "https://alpha.uscreencdn.com/images/programs/3182924/horizontal/c9e5a4a3-85d2-4fa4-94bb-e4417a6173c5.jpg?auto=webp&width=640",
-   "meta": "30 videos",
-   "free": false
-  },
-  {
    "title": "Vincent Kompany's Bayern Munich",
    "href": "https://tactxcoach.com/programs/vincent-kompanys-bayern-munich",
    "img": "https://alpha.uscreencdn.com/images/programs/3261951/horizontal/af5fe871-319b-4484-8691-3df64d161c93.jpg?auto=webp&width=640",
    "meta": "15 videos",
+   "free": false
+  },
+  {
+   "title": "The Individual: Mastering the Game",
+   "href": "https://tactxcoach.com/programs/the-individual-mastering-the-game",
+   "img": "https://alpha.uscreencdn.com/images/programs/3840630/horizontal/44a5edd7-d731-422a-a544-e4aa1678c976.jpeg?auto=webp&width=640",
+   "meta": "73 videos, annual plan",
    "free": false
   }
  ],
@@ -178,17 +178,17 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Aston Villa v Man City: The Full Class",
-   "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
-   "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
-   "dur": "41 min",
-   "meta": "Live class recording"
-  },
-  {
    "title": "Attacking Transition, Risking the Ball: The Full Class",
    "href": "https://tactxcoach.com/programs/attacking-transition-risk-practice01-season-01",
    "img": "https://alpha.uscreencdn.com/images/programs/4426931/horizontal/de16423b-c8fb-4213-9d04-f1f2eaf3fa79.jpg?auto=webp&width=640",
    "dur": "32 min",
+   "meta": "Live class recording"
+  },
+  {
+   "title": "Aston Villa v Man City: The Full Class",
+   "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
+   "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
+   "dur": "41 min",
    "meta": "Live class recording"
   }
  ]
