@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:21:11Z",
+ "updated": "2026-12-08T19:02:27Z",
  "week": {
   "date": "w/c 7 Dec 2026",
   "items": [
@@ -178,17 +178,17 @@
    "meta": "Live class recording"
   },
   {
+   "title": "Vincent Kompany | Tactical Analysis Against Leverkusen",
+   "href": "https://tactxcoach.com/programs/vincent-kompanys-bayern-munich",
+   "img": "https://alpha.uscreencdn.com/images/programs/3262933/horizontal/3d7f5258-179f-4761-a891-f866917e92e0.jpg?auto=webp&width=640",
+   "dur": "19 min",
+   "meta": "Vincent Kompany's Bayern Munich"
+  },
+  {
    "title": "Klopp's Germany: The Full Class",
    "href": "https://tactxcoach.com/programs/klopp-germany-counter-press-tactical-analysis",
    "img": "https://alpha.uscreencdn.com/images/programs/4385033/horizontal/c26a3241-c86e-4fc4-b026-4ceef92f781e.jpg?auto=webp&width=640",
    "dur": "51 min",
-   "meta": "Live class recording"
-  },
-  {
-   "title": "Aston Villa v Man City: The Full Class",
-   "href": "https://tactxcoach.com/programs/aston-villa-v-man-city-tactical-analysis",
-   "img": "https://alpha.uscreencdn.com/images/programs/4414713/horizontal/ef193bf4-04a1-4b16-812e-8ade4e26f6ac.jpeg?auto=webp&width=640",
-   "dur": "41 min",
    "meta": "Live class recording"
   }
  ]
