@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-07T08:49:00Z",
+ "updated": "2026-12-08T07:50:32Z",
  "week": {
   "date": "w/c 7 Dec 2026",
   "items": [
+   {
+    "kind": "New practice, 7 Dec",
+    "name": "The 3v3 Game: Number Call",
+    "href": "https://tactxcoach.com/programs/3v3-game-7-number-call",
+    "img": "https://alpha.uscreencdn.com/images/programs/4467618/horizontal/b5f6da63-a717-4541-a79a-676b6c787a83.jpeg?auto=webp&width=640"
+   },
    {
     "kind": "Tactical analysis, 4 Dec",
     "name": "The Centre Back Role in Man-to-Man Marking",
@@ -63,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "The 3v3 Game: Number Call",
+   "href": "https://tactxcoach.com/programs/3v3-game-7-number-call",
+   "img": "https://alpha.uscreencdn.com/images/programs/4467618/horizontal/b5f6da63-a717-4541-a79a-676b6c787a83.jpeg?auto=webp&width=640",
+   "dur": "1:15",
+   "date": "7 December"
+  },
+  {
    "title": "The 3v3 Game: Cone Kings",
    "href": "https://tactxcoach.com/programs/3v3-game-6-cone-kings",
    "img": "https://alpha.uscreencdn.com/images/programs/4467617/horizontal/7ae8cbc1-47fd-459f-a5bc-b57c074fcd85.jpg?auto=webp&width=640",
@@ -103,13 +116,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4455029/horizontal/8de917b1-c888-4502-85ce-4eb4cf1689e8.jpeg?auto=webp&width=640",
    "dur": "1:10",
    "date": "28 November"
-  },
-  {
-   "title": "The 3v3 Game: 3v3 Practice 10",
-   "href": "https://tactxcoach.com/programs/3v3-practice-10",
-   "img": "https://alpha.uscreencdn.com/images/programs/4452473/horizontal/026b846b-9102-49aa-8dc5-ac18c8cda987.jpeg?auto=webp&width=640",
-   "dur": "1:28",
-   "date": "27 November"
   }
  ],
  "mwCollections": [
@@ -151,17 +157,17 @@
  ],
  "mwVideos": [
   {
-   "title": "Tasos Douvikas: The Full Class",
-   "href": "https://tactxcoach.com/programs/tasos-douvikas-number-9-role",
-   "img": "https://alpha.uscreencdn.com/images/programs/4431187/horizontal/ace19ccc-f97b-413e-b4e6-215651ca612c.jpg?auto=webp&width=640",
-   "dur": "51 min",
-   "meta": "Live class recording"
-  },
-  {
    "title": "Spurs v Ipswich: The Full Class",
    "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
    "img": "https://alpha.uscreencdn.com/images/programs/4455597/horizontal/bca61ea2-31f5-4b92-b63d-3e07d00cdb7b.jpg?auto=webp&width=640",
    "dur": "53 min",
+   "meta": "Live class recording"
+  },
+  {
+   "title": "Tasos Douvikas: The Full Class",
+   "href": "https://tactxcoach.com/programs/tasos-douvikas-number-9-role",
+   "img": "https://alpha.uscreencdn.com/images/programs/4431187/horizontal/ace19ccc-f97b-413e-b4e6-215651ca612c.jpg?auto=webp&width=640",
+   "dur": "51 min",
    "meta": "Live class recording"
   },
   {
@@ -172,10 +178,10 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Attacking Transition, Risking the Ball: The Full Class",
-   "href": "https://tactxcoach.com/programs/attacking-transition-risk-practice01-season-01",
-   "img": "https://alpha.uscreencdn.com/images/programs/4426931/horizontal/de16423b-c8fb-4213-9d04-f1f2eaf3fa79.jpg?auto=webp&width=640",
-   "dur": "32 min",
+   "title": "Klopp's Germany: The Full Class",
+   "href": "https://tactxcoach.com/programs/klopp-germany-counter-press-tactical-analysis",
+   "img": "https://alpha.uscreencdn.com/images/programs/4385033/horizontal/c26a3241-c86e-4fc4-b026-4ceef92f781e.jpg?auto=webp&width=640",
+   "dur": "51 min",
    "meta": "Live class recording"
   },
   {
