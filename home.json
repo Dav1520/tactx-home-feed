@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T19:02:27Z",
+ "updated": "2026-12-09T11:21:00Z",
  "week": {
   "date": "w/c 7 Dec 2026",
   "items": [
    {
     "kind": "Added since 7 Dec",
-    "name": "2 new 3v3 Game practices",
+    "name": "3 new 3v3 Game practices",
     "href": "https://tactxcoach.com/categories/category-ielc6ylnize",
     "img": "https://alpha.uscreencdn.com/images/programs/4467675/horizontal/df7a74dc-a0d1-400d-8589-986131d4fe7e.jpeg?auto=webp&width=640"
    },
@@ -69,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "3v3 Game 9: Big or Small",
+   "href": "https://tactxcoach.com/programs/3v3-game-9-big-or-small",
+   "img": "https://alpha.uscreencdn.com/images/programs/4473541/horizontal/a776d368-8ffe-455a-bc18-cd40034c3344.jpeg?auto=webp&width=640",
+   "dur": "1:27",
+   "date": "9 December"
+  },
+  {
    "title": "The 3v3 Game: Inside Out",
    "href": "https://tactxcoach.com/programs/3v3-game-8-inside-out",
    "img": "https://alpha.uscreencdn.com/images/programs/4467675/horizontal/df7a74dc-a0d1-400d-8589-986131d4fe7e.jpeg?auto=webp&width=640",
@@ -109,13 +116,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4455193/horizontal/24f9360e-1984-43d1-a078-c87049b7b8af.jpeg?auto=webp&width=640",
    "dur": "1:12",
    "date": "1 December"
-  },
-  {
-   "title": "The 3v3 Game: Sweeper Keeper",
-   "href": "https://tactxcoach.com/programs/3v3-game-2-sweeper-keeper",
-   "img": "https://alpha.uscreencdn.com/images/programs/4455039/horizontal/7ae7b0b5-9f93-41f7-86fa-34052e74502c.jpeg?auto=webp&width=640",
-   "dur": "1:18",
-   "date": "30 November"
   }
  ],
  "mwCollections": [
