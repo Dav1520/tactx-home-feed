@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:21:00Z",
+ "updated": "2026-12-10T11:30:40Z",
  "week": {
   "date": "w/c 7 Dec 2026",
   "items": [
@@ -134,13 +134,6 @@
    "free": false
   },
   {
-   "title": "Attacking Transition: Risking the Ball",
-   "href": "https://tactxcoach.com/programs/attacking-transition-risk-practice01-season-01",
-   "img": "https://alpha.uscreencdn.com/images/programs/3545453/horizontal/282f32db-565d-4b9a-ac0e-f9aa3aa21f9e.jpeg?auto=webp&width=640",
-   "meta": "21 videos",
-   "free": false
-  },
-  {
    "title": "Vincent Kompany's Bayern Munich",
    "href": "https://tactxcoach.com/programs/vincent-kompanys-bayern-munich",
    "img": "https://alpha.uscreencdn.com/images/programs/3261951/horizontal/af5fe871-319b-4484-8691-3df64d161c93.jpg?auto=webp&width=640",
@@ -148,10 +141,17 @@
    "free": false
   },
   {
-   "title": "The Individual: Mastering the Game",
-   "href": "https://tactxcoach.com/programs/the-individual-mastering-the-game",
-   "img": "https://alpha.uscreencdn.com/images/programs/3840630/horizontal/44a5edd7-d731-422a-a544-e4aa1678c976.jpeg?auto=webp&width=640",
-   "meta": "73 videos, annual plan",
+   "title": "Attacking Transition: Risking the Ball",
+   "href": "https://tactxcoach.com/programs/attacking-transition-risk-practice01-season-01",
+   "img": "https://alpha.uscreencdn.com/images/programs/3545453/horizontal/282f32db-565d-4b9a-ac0e-f9aa3aa21f9e.jpeg?auto=webp&width=640",
+   "meta": "21 videos",
+   "free": false
+  },
+  {
+   "title": "Risk It: How England Beat the World Champions in Transition",
+   "href": "https://tactxcoach.com/programs/spain-2-3-england-risk-in-attacking-transition",
+   "img": "https://alpha.uscreencdn.com/images/programs/4444295/horizontal/a707cd7b-7d63-4c80-9cc4-6298741a3b1e.jpg?auto=webp&width=640",
+   "meta": "15 videos",
    "free": false
   }
  ],
