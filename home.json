@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-11T11:21:05Z",
+ "updated": "2026-12-11T13:32:40Z",
  "week": {
   "date": "w/c 7 Dec 2026",
   "items": [
+   {
+    "kind": "Live class, Tue 15 Dec, 1pm UK",
+    "name": "Real Madrid and Barcelona Build-Up Concepts",
+    "href": "https://tactxcoach.com/programs/real-madrid-barcelona-build-up-concepts-live-class",
+    "img": "https://alpha.uscreencdn.com/images/programs/4479647/horizontal/e1f37a89-357a-46ac-aca2-2a2989abdaf6.jpg?auto=webp&width=640"
+   },
    {
     "kind": "Added since 7 Dec",
     "name": "4 new 3v3 Game practices",
@@ -14,12 +20,6 @@
     "name": "The Centre Back Role in Man-to-Man Marking",
     "href": "https://tactxcoach.com/programs/centre-back-role-man-to-man-marking",
     "img": "https://alpha.uscreencdn.com/images/programs/4465373/horizontal/a7551a8f-2473-498a-b018-4151fcff1e78.jpg?auto=webp&width=640"
-   },
-   {
-    "kind": "New practice, 4 Dec",
-    "name": "The 3v3 Game: Cone Kings",
-    "href": "https://tactxcoach.com/programs/3v3-game-6-cone-kings",
-    "img": "https://alpha.uscreencdn.com/images/programs/4467617/horizontal/7ae8cbc1-47fd-459f-a5bc-b57c074fcd85.jpg?auto=webp&width=640"
    }
   ]
  },
