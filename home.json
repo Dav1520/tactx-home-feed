@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:25:07Z",
+ "updated": "2026-12-22T11:21:57Z",
  "week": {
   "date": "w/c 21 Dec 2026",
   "items": [
@@ -158,18 +158,18 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Playing Out Around: Technical Practice 1",
-   "href": "https://tactxcoach.com/programs/po-technical-01-around",
-   "img": "https://alpha.uscreencdn.com/images/programs/4311108/horizontal/7e3fe8d0-0e71-4d39-bd8d-d982cfe49a3f.jpeg?auto=webp&width=640",
-   "dur": "6 min",
-   "meta": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through"
-  },
-  {
    "title": "Barcelona and Real Madrid: The Full Class",
    "href": "https://tactxcoach.com/programs/real-madrid-barcelona-build-up-concepts",
    "img": "https://alpha.uscreencdn.com/images/programs/4484535/horizontal/adf44627-49f4-42e5-9d38-0dd173e15475.jpg?auto=webp&width=640",
    "dur": "62 min",
    "meta": "Live class recording"
+  },
+  {
+   "title": "Playing Out Around: Technical Practice 1",
+   "href": "https://tactxcoach.com/programs/po-technical-01-around",
+   "img": "https://alpha.uscreencdn.com/images/programs/4311108/horizontal/7e3fe8d0-0e71-4d39-bd8d-d982cfe49a3f.jpeg?auto=webp&width=640",
+   "dur": "6 min",
+   "meta": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through"
   },
   {
    "title": "Arsenal v Man City: The Full Class",
