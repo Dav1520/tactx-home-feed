@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:21:29Z",
+ "updated": "2026-12-24T19:02:12Z",
  "week": {
   "date": "w/c 21 Dec 2026",
   "items": [
@@ -158,6 +158,13 @@
    "meta": "Live class recording"
   },
   {
+   "title": "11v11 Against the 3-4-3",
+   "href": "https://tactxcoach.com/programs/marcelo-bielsa-unseen-footage",
+   "img": "https://alpha.uscreencdn.com/images/programs/4484651/horizontal/15cbd828-0af5-4a2b-aefe-2fa125e0f9c7.jpg?auto=webp&width=640",
+   "dur": "4 min",
+   "meta": "Marcelo Bielsa: Unseen Footage"
+  },
+  {
    "title": "Barcelona and Real Madrid: The Full Class",
    "href": "https://tactxcoach.com/programs/real-madrid-barcelona-build-up-concepts",
    "img": "https://alpha.uscreencdn.com/images/programs/4484535/horizontal/adf44627-49f4-42e5-9d38-0dd173e15475.jpg?auto=webp&width=640",
@@ -177,13 +184,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4470384/horizontal/630a875c-2a48-454d-9311-d08d7ca23574.jpg?auto=webp&width=640",
    "dur": "72 min",
    "meta": "Live class recording"
-  },
-  {
-   "title": "Vincent Kompany | Tactical Analysis Against Leverkusen",
-   "href": "https://tactxcoach.com/programs/vincent-kompanys-bayern-munich",
-   "img": "https://alpha.uscreencdn.com/images/programs/3262933/horizontal/3d7f5258-179f-4761-a891-f866917e92e0.jpg?auto=webp&width=640",
-   "dur": "19 min",
-   "meta": "Vincent Kompany's Bayern Munich"
   }
  ]
 }
