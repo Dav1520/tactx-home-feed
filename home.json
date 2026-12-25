@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:02:12Z",
+ "updated": "2026-12-25T11:21:59Z",
  "week": {
   "date": "w/c 21 Dec 2026",
   "items": [
@@ -114,17 +114,17 @@
  ],
  "mwCollections": [
   {
-   "title": "Michael Carrick Training Methodology",
-   "href": "https://tactxcoach.com/programs/carrick-collection",
-   "img": "https://alpha.uscreencdn.com/images/programs/4050412/horizontal/cbb1b5ab-b166-4c50-8f2f-49744008c3bc.jpg?auto=webp&width=640",
-   "meta": "174 videos",
-   "free": false
-  },
-  {
    "title": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through",
    "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
    "img": "https://alpha.uscreencdn.com/images/programs/4454024/horizontal/979de67b-c6f6-4f1b-88b7-9d26713d8761.jpg?auto=webp&width=640",
    "meta": "41 videos",
+   "free": false
+  },
+  {
+   "title": "Michael Carrick Training Methodology",
+   "href": "https://tactxcoach.com/programs/carrick-collection",
+   "img": "https://alpha.uscreencdn.com/images/programs/4050412/horizontal/cbb1b5ab-b166-4c50-8f2f-49744008c3bc.jpg?auto=webp&width=640",
+   "meta": "174 videos",
    "free": false
   },
   {
@@ -142,10 +142,10 @@
    "free": false
   },
   {
-   "title": "Pep Guardiola | Training Methodology",
-   "href": "https://tactxcoach.com/programs/collection-vbxyxgzzqic",
-   "img": "https://alpha.uscreencdn.com/images/programs/3182924/horizontal/c9e5a4a3-85d2-4fa4-94bb-e4417a6173c5.jpg?auto=webp&width=640",
-   "meta": "30 videos",
+   "title": "Real Madrid and Barcelona Build-Up Concepts",
+   "href": "https://tactxcoach.com/programs/real-madrid-barcelona-build-up-concepts",
+   "img": "https://alpha.uscreencdn.com/images/programs/4483120/horizontal/0100f9b6-005d-4581-8956-90be5e61a815.jpg?auto=webp&width=640",
+   "meta": "22 videos",
    "free": false
   }
  ],
