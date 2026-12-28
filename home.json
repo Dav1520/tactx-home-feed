@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T11:21:59Z",
+ "updated": "2026-12-28T11:21:37Z",
  "week": {
-  "date": "w/c 21 Dec 2026",
+  "date": "w/c 28 Dec 2026",
   "items": [
    {
     "kind": "Tactical analysis, 15 Dec",
@@ -114,17 +114,17 @@
  ],
  "mwCollections": [
   {
-   "title": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through",
-   "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
-   "img": "https://alpha.uscreencdn.com/images/programs/4454024/horizontal/979de67b-c6f6-4f1b-88b7-9d26713d8761.jpg?auto=webp&width=640",
-   "meta": "41 videos",
-   "free": false
-  },
-  {
    "title": "Michael Carrick Training Methodology",
    "href": "https://tactxcoach.com/programs/carrick-collection",
    "img": "https://alpha.uscreencdn.com/images/programs/4050412/horizontal/cbb1b5ab-b166-4c50-8f2f-49744008c3bc.jpg?auto=webp&width=640",
    "meta": "174 videos",
+   "free": false
+  },
+  {
+   "title": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through",
+   "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
+   "img": "https://alpha.uscreencdn.com/images/programs/4454024/horizontal/979de67b-c6f6-4f1b-88b7-9d26713d8761.jpg?auto=webp&width=640",
+   "meta": "41 videos",
    "free": false
   },
   {
@@ -172,18 +172,18 @@
    "meta": "Live class recording"
   },
   {
-   "title": "Playing Out Around: Technical Practice 1",
-   "href": "https://tactxcoach.com/programs/po-technical-01-around",
-   "img": "https://alpha.uscreencdn.com/images/programs/4311108/horizontal/7e3fe8d0-0e71-4d39-bd8d-d982cfe49a3f.jpeg?auto=webp&width=640",
-   "dur": "6 min",
-   "meta": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through"
-  },
-  {
    "title": "Arsenal v Man City: The Full Class",
    "href": "https://tactxcoach.com/programs/centre-back-role-man-to-man-marking",
    "img": "https://alpha.uscreencdn.com/images/programs/4470384/horizontal/630a875c-2a48-454d-9311-d08d7ca23574.jpg?auto=webp&width=640",
    "dur": "72 min",
    "meta": "Live class recording"
+  },
+  {
+   "title": "Playing Out Around: Technical Practice 1",
+   "href": "https://tactxcoach.com/programs/po-technical-01-around",
+   "img": "https://alpha.uscreencdn.com/images/programs/4311108/horizontal/7e3fe8d0-0e71-4d39-bd8d-d982cfe49a3f.jpeg?auto=webp&width=640",
+   "dur": "6 min",
+   "meta": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through"
   }
  ]
 }
