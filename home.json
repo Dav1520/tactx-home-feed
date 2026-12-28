@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-28T11:21:37Z",
+ "updated": "2026-12-28T19:02:08Z",
  "week": {
   "date": "w/c 28 Dec 2026",
   "items": [
+   {
+    "kind": "New practice, 28 Dec",
+    "name": "3v3 Game 12: Break Out",
+    "href": "https://tactxcoach.com/programs/3v3-game-12-break-out",
+    "img": "https://alpha.uscreencdn.com/images/programs/4498414/horizontal/a8073b33-3620-4cf7-821c-34a82d9eb8ab.jpeg?auto=webp&width=640"
+   },
    {
     "kind": "Tactical analysis, 15 Dec",
     "name": "Real Madrid and Barcelona Build-Up Concepts",
@@ -63,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "3v3 Game 12: Break Out",
+   "href": "https://tactxcoach.com/programs/3v3-game-12-break-out",
+   "img": "https://alpha.uscreencdn.com/images/programs/4498414/horizontal/a8073b33-3620-4cf7-821c-34a82d9eb8ab.jpeg?auto=webp&width=640",
+   "dur": "1:46",
+   "date": "28 December"
+  },
+  {
    "title": "3v3 Game 11: Midfield Mover",
    "href": "https://tactxcoach.com/programs/3v3-game-11-midfield-mover",
    "img": "https://alpha.uscreencdn.com/images/programs/4478598/horizontal/1fd36625-fb8a-4a5a-9e8a-872bb876c5c3.jpeg?auto=webp&width=640",
@@ -103,13 +116,6 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4467617/horizontal/7ae8cbc1-47fd-459f-a5bc-b57c074fcd85.jpg?auto=webp&width=640",
    "dur": "1:25",
    "date": "4 December"
-  },
-  {
-   "title": "The 3v3 Game: Magic Square",
-   "href": "https://tactxcoach.com/programs/3v3-game-5-magic-square",
-   "img": "https://alpha.uscreencdn.com/images/programs/4455200/horizontal/18d66953-465c-41ab-861d-0ebfd586d4f5.jpeg?auto=webp&width=640",
-   "dur": "1:15",
-   "date": "3 December"
   }
  ],
  "mwCollections": [
