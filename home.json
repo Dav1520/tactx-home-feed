@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T19:02:08Z",
+ "updated": "2026-12-29T11:21:14Z",
  "week": {
   "date": "w/c 28 Dec 2026",
   "items": [
    {
-    "kind": "New practice, 28 Dec",
-    "name": "3v3 Game 12: Break Out",
-    "href": "https://tactxcoach.com/programs/3v3-game-12-break-out",
-    "img": "https://alpha.uscreencdn.com/images/programs/4498414/horizontal/a8073b33-3620-4cf7-821c-34a82d9eb8ab.jpeg?auto=webp&width=640"
+    "kind": "Added since 28 Dec",
+    "name": "2 new 3v3 Game practices",
+    "href": "https://tactxcoach.com/categories/category-ielc6ylnize",
+    "img": "https://alpha.uscreencdn.com/images/programs/4498482/horizontal/5df6674f-0dc0-4324-bff8-74d4315878b5.jpeg?auto=webp&width=640"
    },
    {
     "kind": "Tactical analysis, 15 Dec",
@@ -69,6 +69,13 @@
  ],
  "releases": [
   {
+   "title": "3v3 Game 13: Pressure Cooker",
+   "href": "https://tactxcoach.com/programs/3v3-game-13-pressure-cooker",
+   "img": "https://alpha.uscreencdn.com/images/programs/4498482/horizontal/5df6674f-0dc0-4324-bff8-74d4315878b5.jpeg?auto=webp&width=640",
+   "dur": "2:11",
+   "date": "29 December"
+  },
+  {
    "title": "3v3 Game 12: Break Out",
    "href": "https://tactxcoach.com/programs/3v3-game-12-break-out",
    "img": "https://alpha.uscreencdn.com/images/programs/4498414/horizontal/a8073b33-3620-4cf7-821c-34a82d9eb8ab.jpeg?auto=webp&width=640",
@@ -109,28 +116,21 @@
    "img": "https://alpha.uscreencdn.com/images/programs/4467618/horizontal/b5f6da63-a717-4541-a79a-676b6c787a83.jpeg?auto=webp&width=640",
    "dur": "1:15",
    "date": "7 December"
-  },
-  {
-   "title": "The 3v3 Game: Cone Kings",
-   "href": "https://tactxcoach.com/programs/3v3-game-6-cone-kings",
-   "img": "https://alpha.uscreencdn.com/images/programs/4467617/horizontal/7ae8cbc1-47fd-459f-a5bc-b57c074fcd85.jpg?auto=webp&width=640",
-   "dur": "1:25",
-   "date": "4 December"
   }
  ],
  "mwCollections": [
-  {
-   "title": "Michael Carrick Training Methodology",
-   "href": "https://tactxcoach.com/programs/carrick-collection",
-   "img": "https://alpha.uscreencdn.com/images/programs/4050412/horizontal/cbb1b5ab-b166-4c50-8f2f-49744008c3bc.jpg?auto=webp&width=640",
-   "meta": "174 videos",
-   "free": false
-  },
   {
    "title": "De Zerbi's Spurs: Build-Up Play, Playing Around or Through",
    "href": "https://tactxcoach.com/programs/de-zerbi-spurs-v-ipswich-build-up-play",
    "img": "https://alpha.uscreencdn.com/images/programs/4454024/horizontal/979de67b-c6f6-4f1b-88b7-9d26713d8761.jpg?auto=webp&width=640",
    "meta": "41 videos",
+   "free": false
+  },
+  {
+   "title": "Michael Carrick Training Methodology",
+   "href": "https://tactxcoach.com/programs/carrick-collection",
+   "img": "https://alpha.uscreencdn.com/images/programs/4050412/horizontal/cbb1b5ab-b166-4c50-8f2f-49744008c3bc.jpg?auto=webp&width=640",
+   "meta": "174 videos",
    "free": false
   },
   {
